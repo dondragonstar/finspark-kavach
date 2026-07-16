@@ -1,0 +1,62 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+* {
+  scrollbar-width: thin;
+  scrollbar-color: #374151 #111827;
+}
+
+*::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+*::-webkit-scrollbar-track {
+  background: #111827;
+}
+
+*::-webkit-scrollbar-thumb {
+  background: #374151;
+  border-radius: 3px;
+}
+
+@layer components {
+  .badge {
+    @apply inline-flex items-center px-2 py-0.5 text-xs font-medium rounded;
+  }
+  .badge-compromised {
+    @apply bg-red-500/20 text-red-400 border border-red-500/30;
+  }
+  .badge-negligent {
+    @apply bg-amber-500/20 text-amber-400 border border-amber-500/30;
+  }
+  .badge-malicious {
+    @apply bg-red-600/20 text-red-300 border border-red-600/30;
+  }
+  .card {
+    @apply bg-kavach-surface border border-kavach-border rounded-lg;
+  }
+  .btn-primary {
+    @apply px-4 py-2 bg-kavach-accent text-kavach-bg font-medium rounded text-sm
+           hover:bg-kavach-accent/90 transition-colors duration-150;
+  }
+  .btn-danger {
+    @apply px-4 py-2 bg-kavach-critical/20 text-kavach-critical font-medium rounded text-sm
+           border border-kavach-critical/30 hover:bg-kavach-critical/30 transition-colors duration-150;
+  }
+  .btn-warning {
+    @apply px-4 py-2 bg-kavach-medium/20 text-kavach-medium font-medium rounded text-sm
+           border border-kavach-medium/30 hover:bg-kavach-medium/30 transition-colors duration-150;
+  }
+  .btn-stealth {
+    @apply px-4 py-2 bg-kavach-surface-light text-kavach-text-muted font-medium rounded text-sm
+           border border-kavach-border hover:bg-kavach-border transition-colors duration-150;
+  }
+  .stat-value {
+    @apply text-2xl font-bold font-mono;
+  }
+  .stat-label {
+    @apply text-xs text-kavach-text-muted uppercase tracking-wider mt-1;
+  }
+}

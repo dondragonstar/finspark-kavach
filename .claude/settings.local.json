@@ -1,0 +1,17 @@
+{
+  "permissions": {
+    "allow": [
+      "WebFetch(domain:raw.githubusercontent.com)",
+      "Bash(git --version)",
+      "Read(//c/Users/devaj/.claude/**)",
+      "Bash(cat \"C:/Users/devaj/.claude/settings.json\" 2>/dev/null || echo \"NO settings.json\")",
+      "Bash(ls -la superpowers/.claude-plugin)",
+      "Bash(ls -la claude-brainstorm/.claude-plugin)",
+      "WebFetch(domain:docs.anthropic.com)",
+      "Bash(mkdir -p \"C:/Users/devaj/.claude/skills\")",
+      "Bash(mv \"C:/Users/devaj/.claude/external-plugins/superpowers\" \"C:/Users/devaj/.claude/skills/superpowers\")",
+      "Bash(mv \"C:/Users/devaj/.claude/external-plugins/claude-brainstorm\" \"C:/Users/devaj/.claude/skills/brainstorm\")",
+      "Bash(rmdir \"C:/Users/devaj/.claude/external-plugins\")"
+    ]
+  }
+}
